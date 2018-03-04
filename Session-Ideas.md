@@ -8,4 +8,5 @@
 * Untitled session on, typography.
 * Session(s) on Blender by Biswjyoti Mahanto
 * '10 things a DevOps would like a developer to know' by Nirmal Pathak and Dhaval Pancholi
+* Various topic(s) on Java and Java Ecosystem by Pravin Jain
 
