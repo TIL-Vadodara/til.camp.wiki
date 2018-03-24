@@ -10,5 +10,5 @@
 * Session(s) on Blender by Biswjyoti Mahanto
 * Various topic(s) on Java and Java Ecosystem by Pravin Jain
 * Theatre workshop(s) by Apsara Iyengar
-
+* Progressive Web App
 
