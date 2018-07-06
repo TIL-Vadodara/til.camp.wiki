@@ -1,2 +1,2 @@
 - [x] Aadhaar Card
-- [ ] National Anthem in Cinemas
+- [x] National Anthem in Cinemas
